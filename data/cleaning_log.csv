@@ -1,0 +1,11 @@
+dataset,step,rows_before,rows_after,affected_rows,reason
+orders,Remove duplicates,61559,61224,335,Order IDs must be unique.
+orders,Remove missing amounts,61224,61025,199,Missing amounts cannot be reliably inferred.
+orders,Remove negative amounts,61025,60702,323,Negative order amounts are invalid.
+orders,Remove invalid dates,60702,60702,0,Invalid dates cannot be used in analysis.
+orders,Remove future dates,60702,60570,132,Dataset covers the year 2026.
+orders,Normalize status,60570,60570,0,Standardize status capitalization.
+orders,Flag high IQR values,60570,60570,3873,Retain high values; flag for investigation.
+customers,Remove duplicate IDs,2251,2224,27,Keep the most complete customer record.
+customers,Normalize city names,2224,2224,1213,Standardize city spelling and capitalization.
+customers,Normalize phone numbers,2224,2224,2224,Convert valid phone numbers to +994 format.
